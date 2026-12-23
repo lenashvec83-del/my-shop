@@ -20,7 +20,7 @@ export default {
 	</script>
 
 	<style scoped>
-	.product-card {
+		.product-card {
 		max-width: 300px;
 		border: 1px solid #e0e0e0;
 		border-radius: 12px;
